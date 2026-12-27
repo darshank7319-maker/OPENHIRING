@@ -1,81 +1,100 @@
-# 🐍 OPENHIRING – Python Programming Practice
+# WEEK 1 - PYTHON PROGRAMMING LEARNINGS
 
-## 📌 About the Repository
+## About
 
-Welcome to my **Open Hiring** repository!
+This repository documents my learning journey during Week 1 of Challenge 32 - Google Cloud AI Hackathon, organized by Evonence under the AI and Data Intelligence domain.
 
-This repository contains my Python programming practice programs developed as part of the **Google Cloud AI Hackathon – Challenge 32**, organized by Evonence.
+During this week, I learned Python fundamentals, practised logical thinking, solved programming exercises and explored Git and GitHub for version control.
 
-The main objective is to improve my Python programming skills, logical thinking, and problem-solving abilities through practical exercises.
+## 1. Python Fundamentals
 
-## 🎯 Learning Objectives
+- Introduction to Python programming.
+- Variables and their usage.
+- Different data types such as int, float, string and boolean.
+- Taking user input using input().
+- Displaying output using print().
 
-- Understand Python fundamentals.
-- Practise loops and conditional statements.
-- Improve logical thinking and problem-solving.
-- Develop programming skills through practical exercises.
-- Maintain code using Git and GitHub.
+## 2. Conditional Statements
 
-## 📂 Programs Included
+- Understanding if statements.
+- Using if-else conditions.
+- Using if-elif-else statements.
+- Applying comparison and logical operators.
+- Making decisions based on conditions.
 
-| Program | Description | Concept |
+## 3. Looping Statements
+
+- Understanding for loops.
+- Understanding while loops.
+- Using the range() function.
+- Using break to terminate loops.
+- Repeating statements using loops.
+
+## 4. Practical Python Programs
+
+I practised the following five Python programs.
+
+| No. | Program | Concept Learned |
 |---|---|---|
-| Program 1 | Print numbers from 1 to N | For Loop |
-| Program 2 | Sum of N natural numbers | For Loop |
-| Program 3 | Multiplication table | For Loop |
-| Program 4 | Factorial of a number | While Loop |
-| Program 5 | Reverse a number | While Loop |
+| 1 | Print Numbers from 1 to N | For Loop |
+| 2 | Sum of N Natural Numbers | For Loop |
+| 3 | Multiplication Table | For Loop |
+| 4 | Factorial of a Number | While Loop |
+| 5 | Reverse a Number | While Loop |
 
-## 💻 Technologies Used
+## 5. Logical Thinking and Problem Solving
+
+- Improved logical reasoning.
+- Learned to break problems into smaller steps.
+- Practised arithmetic operations.
+- Developed problem-solving skills through Python exercises.
+
+## 6. Tools and Technologies
 
 - Python
 - Visual Studio Code
 - Git
 - GitHub
 
-## ▶️ How to Run
+## 7. Git and GitHub Learning
 
-1. Clone the repository:
+I learned how to:
 
-```bash
-git clone https://github.com/darshank7319-maker/OPENHIRING.git
-```
+- Create a GitHub repository.
+- Initialize a Git repository.
+- Add files using git add.
+- Commit changes using git commit.
+- Connect a local repository to GitHub.
+- Push code using git push.
 
-2. Open the project folder in VS Code.
+## 8. Key Learning Outcomes
 
-3. Run any Python program:
+By the end of Week 1, I gained practical knowledge of Python fundamentals, conditional statements and looping concepts. I also improved my logical thinking by solving five basic programming problems.
 
-```bash
-python "Program 1.py"
-```
+Additionally, I learned how to manage and upload my programming work using Git and GitHub.
 
-Replace `Program 1.py` with the filename you want to execute.
+## 9. Next Week's Learning Goals
 
-## 📚 Concepts Covered
+- Practise advanced Python programs.
+- Learn functions and string operations.
+- Solve more logical programming problems.
+- Explore Python libraries.
+- Understand basic AI and Data Intelligence concepts.
 
-- Variables
-- Data Types
-- Input and Output
-- Arithmetic Operators
-- For Loop
-- While Loop
-- Conditional Statements
-- Basic Problem Solving
+## Author
 
-## 🚀 Learning Outcome
+Name: Darshan
 
-Through these exercises, I improved my understanding of Python loops, arithmetic operations, and basic programming logic. I also gained practical experience using Git and GitHub to manage and publish my code.
+Challenge: 32 - Google Cloud AI Hackathon
 
-## 👨‍💻 Author
+Organizer: Evonence
 
-**Darshan**
+Domain: AI and Data Intelligence
 
-GitHub: [darshank7319-maker](https://github.com/darshank7319-maker)
+Week: 1 (Days 1-5)
 
-## 🔗 Repository Link
+## GitHub Repository
 
-[OPENHIRING – GitHub Repository](https://github.com/darshank7319-maker/OPENHIRING)
+https://github.com/darshank7319-maker/OPENHIRING
 
----
-
-⭐ Thank you for visiting my repository!
+Learning, Practising and Improving Every Day!
